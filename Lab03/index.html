@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лаборатори 03: Оюутны анкет (CSS загвартай)</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1 class="site-title">Оюутны Бүртгэл</h1>
+  </header>
+
+  <main class="container">
+    <article class="card">
+      <section>
+        <h2 class="form-title">Оюутны Анкет Бөглөх</h2>
+        <p class="form-intro">Доорх формын дагуу мэдээллээ бүрэн, үнэн зөв зааж бөглөнө үү.</p>
+
+        <form action="#" method="POST" enctype="multipart/form-data">
+          <fieldset class="form-group">
+            <legend class="form-legend">Хувийн мэдээлэл</legend>
+
+            <p class="form-field">
+              <label class="form-label" for="fullname">Овог нэр</label>
+              <span class="badge">Заавал</span>
+              <input class="form-input" type="text" id="fullname" name="fullname" placeholder="Г.Энхбилгүүн" required minlength="2">
+            </p>
+
+            <p class="form-field">
+              <label class="form-label" for="email">Цахим хаяг (Email)</label>
+              <span class="badge">Заавал</span>
+              <input class="form-input" type="email" id="email" name="email" placeholder="face123@gmail.com" required>
+            </p>
+
+            <p class="form-field">
+              <label class="form-label" for="password">Нууц үг</label>
+              <span class="badge">Заавал</span>
+              <span class="tooltip">?<span class="tooltip-text">Хамгийн багадаа 6 тэмдэгт</span></span>
+              <input class="form-input" type="password" id="password" name="password" required minlength="6">
+            </p>
+
+            <p class="form-field">
+              <label class="form-label" for="phone">Утасны дугаар</label>
+              <span class="badge">Заавал</span>
+              <input class="form-input" type="tel" id="phone" name="phone" pattern="[0-9]{8}" placeholder="88112233" required>
+            </p>
+
+            <p class="form-field">
+              <label class="form-label" for="dob">Төрсөн огноо</label>
+              <span class="badge">Заавал</span>
+              <input class="form-input" type="date" id="dob" name="dob" required>
+            </p>
+
+            <fieldset class="form-group radio-group">
+              <legend class="form-legend">Хүйс</legend>
+              <input type="radio" id="male" name="gender" value="male" required>
+              <label class="radio-label" for="male">Эрэгтэй</label>
+              <input type="radio" id="female" name="gender" value="female">
+              <label class="radio-label" for="female">Эмэгтэй</label>
+            </fieldset>
+          </fieldset>
+
+          <fieldset class="form-group">
+            <legend class="form-legend">Боловсрол ба Сонирхол</legend>
+
+            <p class="form-field">
+              <label class="form-label" for="degree">Суралцаж буй түвшин</label>
+              <span class="badge">Заавал</span>
+              <select class="form-input" id="degree" name="degree" required>
+                <option value="">-- Сонгоно уу --</option>
+                <option value="bachelor">Бакалавр</option>
+                <option value="master">Магистр</option>
+                <option value="doctor">Докторант</option>
+              </select>
+            </p>
+
+            <fieldset class="form-group radio-group">
+              <legend class="form-legend">Сонирхож буй технологиуд</legend>
+              <input type="checkbox" id="html" name="skills" value="HTML">
+              <label class="radio-label" for="html">HTML5 / CSS3</label>
+              <input type="checkbox" id="js" name="skills" value="JavaScript">
+              <label class="radio-label" for="js">JavaScript</label>
+              <input type="checkbox" id="php" name="skills" value="PHP">
+              <label class="radio-label" for="php">PHP &amp; MySQL</label>
+            </fieldset>
+
+            <p class="form-field">
+              <label class="form-label" for="avatar">Профайл зураг оруулна уу</label>
+              <input class="form-input" type="file" id="avatar" name="avatar" accept="image/*">
+            </p>
+
+            <p class="form-field">
+              <label class="form-label" for="bio">Товч танилцуулга / Өөрийн тухай</label>
+              <textarea class="form-input" id="bio" name="bio" rows="4" placeholder="Өөрийн танилцуулгыг энд бичнэ үү..."></textarea>
+            </p>
+          </fieldset>
+
+          <div class="btn-row">
+            <button class="btn btn-primary" type="submit">Анкет Илгээх</button>
+            <button class="btn btn-secondary" type="reset">Дахин эхлүүлэх</button>
+          </div>
+        </form>
+      </section>
+    </article>
+
+    <section class="card">
+      <h2 class="form-title">Миний сонирхол</h2>
+      <ul class="interest-list">
+        <li>Веб хөгжүүлэлт</li>
+        <li>Фото зураг авах</li>
+        <li>Кино үзэх</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2 class="form-title">Миний дүн</h2>
+      <table class="grade-table">
+        <thead>
+          <tr><th>Хичээл</th><th>Дүн</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Веб зохиомж</td><td>95</td></tr>
+          <tr><td>Мэдээллийн сан</td><td>88</td></tr>
+          <tr><td>Алгоритм</td><td>92</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Веб зохиомж хичээл. Бүх эрх хуулиар хамгаалагдсан.</p>
+  </footer>
+</body>
+</html>
