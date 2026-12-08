@@ -1,0 +1,35 @@
+@use "../abstracts" as *;
+
+.hero {
+  min-height: rem(400px);
+  display: flex;
+  align-items: center;
+  padding: rem(60px) 7%;
+  background-color: var(--hero-bg);
+
+  &__content {
+    max-width: rem(620px);
+    animation: fade-up 0.8s var(--ease) both;
+  }
+
+  &__title {
+    font-size: rem(42px);
+    line-height: 1.2;
+    color: var(--white);
+    margin-bottom: rem(20px);
+
+    @include respond(sm) {
+      font-size: rem(32px);
+    }
+  }
+
+  &__accent {
+    color: var(--blue-300);
+  }
+
+  &__text {
+    font-size: rem(18px);
+    color: var(--text-on-dark);
+    margin-bottom: rem(30px);
+  }
+}

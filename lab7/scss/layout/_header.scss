@@ -1,0 +1,41 @@
+@use "../abstracts" as *;
+
+.site-header {
+  @include flex-center($justify: space-between, $gap: rem(20px));
+  padding: rem(25px) 7%;
+  background-color: var(--header-bg);
+
+  @include respond(sm) {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  &__brand {
+    @include flex-center($justify: normal, $gap: rem(15px));
+
+    @include respond(sm) {
+      flex-direction: column;
+    }
+  }
+
+  &__logo {
+    width: rem(52px);
+    height: rem(52px);
+    color: var(--blue-300);
+    flex-shrink: 0;
+  }
+
+  &__title {
+    color: var(--white);
+    font-size: rem(28px);
+    margin-bottom: rem(2px);
+
+    @include respond(sm) {
+      font-size: rem(24px);
+    }
+  }
+
+  &__tagline {
+    color: var(--text-on-dark);
+  }
+}

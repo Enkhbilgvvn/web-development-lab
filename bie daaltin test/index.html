@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Инээмсэглэл шүдний эмнэлэг — шүдний үзлэг, эмчилгээ, цэвэрлэгээ, цайруулалт. Үзлэгийн цагаа онлайнаар захиалаарай.">
+    <title>Инээмсэглэл Шүдний Эмнэлэг</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div>
+            <h1>Инээмсэглэл Шүдний Эмнэлэг</h1>
+            <p>Таны эрүүл, сайхан инээмсэглэлийн төлөө</p>
+        </div>
+
+        <a href="#appointment" class="appointment-btn">Цаг авах</a>
+    </header>
+
+    <nav class="navbar">
+        <div class="logo">Инээмсэглэл</div>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Цэс нээх">
+        <label for="menu-toggle" class="hamburger">
+            <span></span><span></span><span></span>
+        </label>
+
+        <ul class="nav-links">
+            <li><a href="#home">Нүүр</a></li>
+            <li><a href="#about">Бидний тухай</a></li>
+            <li><a href="#services">Үйлчилгээ</a></li>
+            <li><a href="#doctors">Эмч нар</a></li>
+            <li><a href="#contact">Холбоо барих</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h2>Шүдний үзлэгийн цагаа<br>хялбархан захиалаарай</h2>
+
+                <p>
+                    Мэргэжлийн эмч, орчин үеийн тоног төхөөрөмж,
+                    найдвартай үйлчилгээ.
+                </p>
+
+                <a href="#appointment" class="hero-btn">Үзлэгийн цаг авах</a>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <h2>Бидний тухай</h2>
+            <p>
+                Инээмсэглэл шүдний эмнэлэг нь өвчтөн бүрт анхааралтай хандаж,
+                орчин үеийн тоног төхөөрөмж ашиглан чанартай, аюулгүй
+                үйлчилгээ үзүүлэхийг зорьдог. Бид хүүхэд, том хүн бүх насныханд
+                шүдний иж бүрэн үйлчилгээ санал болгодог.
+            </p>
+        </section>
+
+        <section class="services" id="services">
+
+            <h2>Манай үйлчилгээ</h2>
+
+            <div class="service-grid">
+
+                <article class="service-card">
+                    <div class="icon" aria-hidden="true">🦷</div>
+                    <h3>Шүдний үзлэг</h3>
+                    <p>
+                        Шүд болон амны хөндийн ерөнхий байдлыг
+                        мэргэжлийн эмчээр үзүүлээрэй.
+                    </p>
+                    <a href="#appointment">Цаг авах →</a>
+                </article>
+
+                <article class="service-card">
+                    <div class="icon" aria-hidden="true">✨</div>
+                    <h3>Шүд цайруулах</h3>
+                    <p>
+                        Шүдний өнгийг сэргээж, илүү цэвэрхэн
+                        инээмсэглэлтэй болоход тусална.
+                    </p>
+                    <a href="#appointment">Цаг авах →</a>
+                </article>
+
+                <article class="service-card">
+                    <div class="icon" aria-hidden="true">🩺</div>
+                    <h3>Шүдний эмчилгээ</h3>
+                    <p>
+                        Цоорол болон бусад шүдний асуудлыг
+                        мэргэжлийн түвшинд эмчилнэ.
+                    </p>
+                    <a href="#appointment">Цаг авах →</a>
+                </article>
+
+                <article class="service-card">
+                    <div class="icon" aria-hidden="true">😁</div>
+                    <h3>Шүдний цэвэрлэгээ</h3>
+                    <p>
+                        Шүдний өнгөр болон чулууг мэргэжлийн
+                        аргаар цэвэрлэнэ.
+                    </p>
+                    <a href="#appointment">Цаг авах →</a>
+                </article>
+
+                <article class="service-card">
+                    <div class="icon" aria-hidden="true">🧒</div>
+                    <h3>Хүүхдийн шүд</h3>
+                    <p>
+                        Хүүхдийн шүдний эрүүл мэндэд зориулсан
+                        үзлэг, зөвлөгөө, эмчилгээ.
+                    </p>
+                    <a href="#appointment">Цаг авах →</a>
+                </article>
+
+                <article class="service-card">
+                    <div class="icon" aria-hidden="true">💎</div>
+                    <h3>Гоо сайхны эмчилгээ</h3>
+                    <p>
+                        Инээмсэглэлийн харагдах байдлыг
+                        сайжруулах гоо сайхны үйлчилгээ.
+                    </p>
+                    <a href="#appointment">Цаг авах →</a>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="doctors" id="doctors">
+
+            <h2>Манай эмч нар</h2>
+
+            <div class="doctor-grid">
+
+                <article class="doctor-card">
+                    <div class="icon" aria-hidden="true">🧑‍⚕️</div>
+                    <h3>Ерөнхий шүдний эмч</h3>
+                    <p>Үзлэг, оношилгоо, цоорол эмчилгээ.</p>
+                </article>
+
+                <article class="doctor-card">
+                    <div class="icon" aria-hidden="true">👩‍⚕️</div>
+                    <h3>Хүүхдийн шүдний эмч</h3>
+                    <p>Хүүхдийн шүдний үзлэг, урьдчилан сэргийлэлт.</p>
+                </article>
+
+                <article class="doctor-card">
+                    <div class="icon" aria-hidden="true">👨‍⚕️</div>
+                    <h3>Гоо сайхны шүдний эмч</h3>
+                    <p>Шүд цайруулах, инээмсэглэл засах үйлчилгээ.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="appointment" id="appointment">
+
+            <div class="appointment-info">
+                <h2>Үзлэгийн цаг авах</h2>
+
+                <p>
+                    Өөрт тохиромжтой өдөр, цагаа сонгон
+                    урьдчилан бүртгүүлээрэй.
+                </p>
+
+                <div class="contact-info">
+                    <p>📞 7000-1234</p>
+                    <p>📍 Улаанбаатар хот</p>
+                    <p>🕒 Даваа–Баасан: 09:00–18:00</p>
+                    <p>🕒 Бямба: 10:00–16:00</p>
+                </div>
+            </div>
+
+            <form class="appointment-form" action="#" method="POST">
+
+                <label for="name">Нэр</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Нэрээ оруулна уу"
+                    required
+                    minlength="2"
+                >
+
+                <label for="phone">Утасны дугаар</label>
+                <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="88112233"
+                    pattern="[0-9]{8}"
+                    inputmode="numeric"
+                    maxlength="8"
+                    title="8 оронтой утасны дугаар оруулна уу"
+                    required
+                >
+
+                <label for="service">Үйлчилгээ сонгох</label>
+                <select id="service" name="service" required>
+                    <option value="">-- Сонгоно уу --</option>
+                    <option>Шүдний үзлэг</option>
+                    <option>Шүд цайруулах</option>
+                    <option>Шүдний эмчилгээ</option>
+                    <option>Шүдний цэвэрлэгээ</option>
+                    <option>Хүүхдийн шүд</option>
+                    <option>Гоо сайхны эмчилгээ</option>
+                </select>
+
+                <label for="date">Үзлэгийн өдөр</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="time">Үзлэгийн цаг</label>
+                <input type="time" id="time" name="time" min="09:00" max="18:00" required>
+
+                <button type="submit">Цаг захиалах</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer class="footer" id="contact">
+
+        <div>
+            <h3>Инээмсэглэл Шүдний Эмнэлэг</h3>
+            <p>Таны эрүүл инээмсэглэл — бидний зорилго.</p>
+        </div>
+
+        <div>
+            <h3>Холбоо барих</h3>
+            <p>Утас: <a href="tel:70001234">7000-1234</a></p>
+            <p>Имэйл: <a href="mailto:info@smile.mn">info@smile.mn</a></p>
+        </div>
+
+        <div>
+            <h3>Ажлын цаг</h3>
+            <p>Даваа–Баасан: 09:00–18:00</p>
+            <p>Бямба: 10:00–16:00</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>

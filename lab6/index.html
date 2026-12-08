@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Инээмсэглэл шүдний эмнэлэг: үйлчилгээ, эмнэлгийн зургийн цомог, эмч нар, танилцуулга видео.">
+    <title>Лаб 6 | Инээмсэглэл Шүдний Эмнэлэг</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="brand">
+            <svg class="brand-logo" viewBox="0 0 64 64" role="img" aria-labelledby="logo-title">
+                <title id="logo-title">Инээмсэглэл шүдний эмнэлгийн лого</title>
+                <path d="M20 8c-7 0-12 6-12 14 0 6 2 10 4 15 2 6 3 19 8 19 4 0 4-9 6-14 1-3 2-4 6-4s5 1 6 4c2 5 2 14 6 14 5 0 6-13 8-19 2-5 4-9 4-15 0-8-5-14-12-14-5 0-8 3-12 3s-7-3-12-3z"
+                      fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+            </svg>
+            <div>
+                <h1>Инээмсэглэл Шүдний Эмнэлэг</h1>
+                <p>Таны эрүүл, сайхан инээмсэглэлийн төлөө</p>
+            </div>
+        </div>
+
+        <a href="#appointment" class="appointment-btn">Цаг авах</a>
+    </header>
+
+    <nav class="navbar" aria-label="Үндсэн цэс">
+        <a href="#home" class="logo">Инээмсэглэл</a>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Цэс нээх">
+        <label for="menu-toggle" class="hamburger">
+            <span></span><span></span><span></span>
+        </label>
+
+        <ul class="nav-links">
+            <li><a href="#home">Нүүр</a></li>
+            <li><a href="#services">Үйлчилгээ</a></li>
+            <li><a href="#gallery">Зургийн цомог</a></li>
+            <li><a href="#doctors">Эмч нар</a></li>
+            <li><a href="#video">Видео</a></li>
+            <li><a href="#contact">Холбоо барих</a></li>
+        </ul>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false">
+            <span class="theme-icon" aria-hidden="true">🌙</span>
+            <span class="theme-label">Dark mode</span>
+        </button>
+    </nav>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h2>Шүдний үзлэгийн цагаа<br>хялбараар <span class="accent">захиалаарай</span></h2>
+                <p>Мэргэжлийн эмч, орчин үеийн тоног төхөөрөмж, найдвартай үйлчилгээ.</p>
+                <a href="#appointment" class="hero-btn">Үзлэгийн цаг авах</a>
+            </div>
+        </section>
+
+        <section class="services" id="services">
+            <h2>Манай үйлчилгээ</h2>
+
+            <div class="service-grid">
+                <article class="service-card" style="--i: 0">
+                    <div class="icon" aria-hidden="true"></div>
+                    <h3>Шүдний үзлэг</h3>
+                    <p>Шүд болон амны хөндийн ерөнхий байдлыг мэргэжлийн эмчээр үзүүлээрэй.</p>
+                    <a href="#appointment">Цаг авах <span aria-hidden="true">→</span></a>
+                </article>
+
+                <article class="service-card" style="--i: 1">
+                    <div class="icon" aria-hidden="true"></div>
+                    <h3>Шүд цайруулах</h3>
+                    <p>Шүдний өнгийг сэргээж, илүү цэвэрхэн инээмсэглэлтэй болоход тусална.</p>
+                    <a href="#appointment">Цаг авах <span aria-hidden="true">→</span></a>
+                </article>
+
+                <article class="service-card" style="--i: 2">
+                    <div class="icon" aria-hidden="true"></div>
+                    <h3>Шүдний эмчилгээ</h3>
+                    <p>Цоорол болон бусад шүдний асуудлыг мэргэжлийн түвшинд эмчилнэ.</p>
+                    <a href="#appointment">Цаг авах <span aria-hidden="true">→</span></a>
+                </article>
+
+                <article class="service-card" style="--i: 3">
+                    <div class="icon" aria-hidden="true"></div>
+                    <h3>Шүдний цэвэрлэгээ</h3>
+                    <p>Шүдний өнгөр болон чулууг мэргэжлийн аргаар цэвэрлэнэ.</p>
+                    <a href="#appointment">Цаг авах <span aria-hidden="true">→</span></a>
+                </article>
+
+                <article class="service-card" style="--i: 4">
+                    <div class="icon" aria-hidden="true"></div>
+                    <h3>Хүүхдийн шүд</h3>
+                    <p>Хүүхдийн шүдний эрүүл мэндэд зориулсан үзлэг, зөвлөгөө, эмчилгээ.</p>
+                    <a href="#appointment">Цаг авах <span aria-hidden="true">→</span></a>
+                </article>
+
+                <article class="service-card" style="--i: 5">
+                    <div class="icon" aria-hidden="true"></div>
+                    <h3>Гоо сайхны эмчилгээ</h3>
+                    <p>Инээмсэглэлийн харагдах байдлыг сайжруулах гоо сайхны үйлчилгээ.</p>
+                    <a href="#appointment">Цаг авах <span aria-hidden="true">→</span></a>
+                </article>
+            </div>
+        </section>
+
+        <section class="gallery" id="gallery">
+            <h2>Зургийн цомог</h2>
+            <p class="section-intro">Манай эмнэлгийн орчин, тоног төхөөрөмж. Зураг: Pexels.</p>
+
+            <ul class="gallery-grid">
+                <li style="--i: 0">
+                    <figure>
+                        <a href="img/photo1.jpg" class="gallery-link">
+                            <img src="img/photo1.jpg" alt="Шүдний эмч, туслах эмч орчин үеийн эмчилгээний кабинетэд" width="900" height="600" loading="lazy">
+                        </a>
+                        <figcaption>Эмчилгээний кабинет</figcaption>
+                    </figure>
+                </li>
+                <li style="--i: 1">
+                    <figure>
+                        <a href="img/photo2.jpg" class="gallery-link">
+                            <img src="img/photo2.jpg" alt="Шүдний эмч өвчтөний шүдийг үзэж байгаа нь" width="900" height="600" loading="lazy">
+                        </a>
+                        <figcaption>Үзлэг</figcaption>
+                    </figure>
+                </li>
+                <li style="--i: 2">
+                    <figure>
+                        <a href="img/photo3.jpg" class="gallery-link">
+                            <img src="img/photo3.jpg" alt="Эмч нар өвчтөнд шүдний рентген зургийг дэлгэцээр тайлбарлаж байгаа нь" width="900" height="600" loading="lazy">
+                        </a>
+                        <figcaption>Рентген оношилгоо</figcaption>
+                    </figure>
+                </li>
+                <li style="--i: 3">
+                    <figure>
+                        <a href="img/photo4.jpg" class="gallery-link">
+                            <img src="img/photo4.jpg" alt="Шүдний эмчилгээний төхөөрөмжийн багаж барих хэсэг, ард нь эмч" width="900" height="600" loading="lazy">
+                        </a>
+                        <figcaption>Орчин үеийн тоног төхөөрөмж</figcaption>
+                    </figure>
+                </li>
+                <li style="--i: 4">
+                    <figure>
+                        <a href="img/photo5.jpg" class="gallery-link">
+                            <img src="img/photo5.jpg" alt="Эмч нар өвчтөнтэй эмчилгээний төлөвлөгөө ярилцаж байгаа нь" width="900" height="600" loading="lazy">
+                        </a>
+                        <figcaption>Эмчилгээний төлөвлөгөө</figcaption>
+                    </figure>
+                </li>
+                <li style="--i: 5">
+                    <figure>
+                        <a href="img/photo6.jpg" class="gallery-link">
+                            <img src="img/photo6.jpg" alt="Хоёр шүдний эмч tablet барин өвчтөний хажууд зогсож байгаа нь" width="900" height="600" loading="lazy">
+                        </a>
+                        <figcaption>Манай баг</figcaption>
+                    </figure>
+                </li>
+            </ul>
+        </section>
+
+        <section class="doctors" id="doctors">
+            <h2>Манай эмч нар</h2>
+
+            <div class="doctor-grid">
+
+                <article class="flip-card">
+                    <div class="flip-inner">
+                        <div class="flip-face flip-front">
+                            <div class="icon" aria-hidden="true"></div>
+                            <h3>Б. Ганбат</h3>
+                            <p>Ерөнхий шүдний эмч</p>
+                            <button type="button" class="flip-btn" aria-expanded="false">Дэлгэрэнгүй</button>
+                        </div>
+                        <div class="flip-face flip-back" inert>
+                            <h3>Б. Ганбат</h3>
+                            <p>12 жилийн туршлагатай. Үзлэг, оношилгоо, цоорол эмчилгээ.</p>
+                            <button type="button" class="flip-btn">Буцах</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="flip-card">
+                    <div class="flip-inner">
+                        <div class="flip-face flip-front">
+                            <div class="icon" aria-hidden="true"></div>
+                            <h3>С. Номин</h3>
+                            <p>Хүүхдийн шүдний эмч</p>
+                            <button type="button" class="flip-btn" aria-expanded="false">Дэлгэрэнгүй</button>
+                        </div>
+                        <div class="flip-face flip-back" inert>
+                            <h3>С. Номин</h3>
+                            <p>8 жилийн туршлагатай. Хүүхдийн шүдний үзлэг, урьдчилан сэргийлэлт.</p>
+                            <button type="button" class="flip-btn">Буцах</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="flip-card">
+                    <div class="flip-inner">
+                        <div class="flip-face flip-front">
+                            <div class="icon" aria-hidden="true"></div>
+                            <h3>Д. Тэмүүлэн</h3>
+                            <p>Гоо сайхны шүдний эмч</p>
+                            <button type="button" class="flip-btn" aria-expanded="false">Дэлгэрэнгүй</button>
+                        </div>
+                        <div class="flip-face flip-back" inert>
+                            <h3>Д. Тэмүүлэн</h3>
+                            <p>10 жилийн туршлагатай. Шүд цайруулах, инээмсэглэл засах.</p>
+                            <button type="button" class="flip-btn">Буцах</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="media" id="video">
+            <h2>Шүд зөв угаах заавар</h2>
+
+            <div class="media-grid">
+                <figure class="video-box">
+                    <video controls preload="metadata" width="640" height="360" poster="img/poster.jpg">
+                        <source src="video/clip.webm" type="video/webm">
+                        <source src="video/clip.mp4" type="video/mp4">
+                        <track kind="captions" src="video/clip.mn.vtt" srclang="mn" label="Монгол" default>
+                        <p>Таны browser видео тоглуулж чадахгүй байна.
+                            <a href="video/clip.mp4">Видеог татаж үзэх</a></p>
+                    </video>
+                    <figcaption>Шүд зөв угаах заавар (20 сек, монгол хадмалтай). Видео: Tima Miroshnichenko, Pexels</figcaption>
+                </figure>
+
+                <figure class="map-box">
+                    <iframe
+                        title="Инээмсэглэл шүдний эмнэлгийн байршил, газрын зураг"
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=106.895%2C47.905%2C106.945%2C47.930&amp;layer=mapnik&amp;marker=47.9185%2C106.9175"
+                        width="640" height="360"
+                        loading="lazy"
+                        referrerpolicy="no-referrer"
+                        sandbox="allow-scripts allow-same-origin">
+                    </iframe>
+                    <figcaption>Байршил: Улаанбаатар хот</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="appointment" id="appointment">
+            <div class="appointment-info">
+                <h2>Үзлэгийн цаг авах</h2>
+                <p>Өөрт тохиромжтой өдөр, цагаа сонгон урьдчилан бүртгүүлээрэй.</p>
+
+                <div class="contact-info">
+                    <p>📞 7000-1234</p>
+                    <p>📍 Улаанбаатар хот</p>
+                    <p>🕒 Даваа–Баасан: 09:00–18:00</p>
+                    <p>🕒 Бямба: 10:00–16:00</p>
+                </div>
+            </div>
+
+            <form class="appointment-form" action="#" method="POST">
+                <label for="name">Нэр</label>
+                <input type="text" id="name" name="name" placeholder="Нэрээ оруулна уу" required minlength="2">
+
+                <label for="phone">Утасны дугаар</label>
+                <input type="tel" id="phone" name="phone" placeholder="88112233" pattern="[0-9]{8}"
+                       inputmode="numeric" maxlength="8" title="8 оронтой утасны дугаар оруулна уу" required>
+
+                <label for="service">Үйлчилгээ сонгох</label>
+                <select id="service" name="service" required>
+                    <option value="">-- Сонгоно уу --</option>
+                    <option>Шүдний үзлэг</option>
+                    <option>Шүд цайруулах</option>
+                    <option>Шүдний эмчилгээ</option>
+                    <option>Шүдний цэвэрлэгээ</option>
+                    <option>Хүүхдийн шүд</option>
+                    <option>Гоо сайхны эмчилгээ</option>
+                </select>
+
+                <label for="date">Үзлэгийн өдөр</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="time">Үзлэгийн цаг</label>
+                <input type="time" id="time" name="time" min="09:00" max="18:00" required>
+
+                <button type="submit">Цаг захиалах</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="footer" id="contact">
+        <div>
+            <h3>Инээмсэглэл Шүдний Эмнэлэг</h3>
+            <p>Таны эрүүл инээмсэглэл — бидний зорилго.</p>
+        </div>
+        <div>
+            <h3>Холбоо барих</h3>
+            <p>Утас: <a href="tel:70001234">7000-1234</a></p>
+            <p>Имэйл: <a href="mailto:info@smile.mn">info@smile.mn</a></p>
+        </div>
+        <div>
+            <h3>Ажлын цаг</h3>
+            <p>Даваа–Баасан: 09:00–18:00</p>
+            <p>Бямба: 10:00–16:00</p>
+        </div>
+    </footer>
+
+</body>
+</html>

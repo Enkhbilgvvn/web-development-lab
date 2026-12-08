@@ -1,0 +1,33 @@
+@use "../abstracts" as *;
+
+.media {
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: rem(25px);
+
+    @include respond(md) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__figure {
+    @include surface-box;
+    overflow: hidden;
+  }
+
+  &__frame {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    background-color: #000;
+  }
+
+  &__caption {
+    padding: rem(12px) rem(15px);
+    color: var(--text-muted);
+    font-size: rem(15px);
+  }
+}

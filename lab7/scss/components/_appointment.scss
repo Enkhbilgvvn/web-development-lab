@@ -1,0 +1,86 @@
+@use "../abstracts" as *;
+
+.appointment {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: rem(50px);
+  max-width: rem(1100px);
+  margin: rem(70px) auto;
+  padding: rem(40px);
+  background-color: var(--surface-soft);
+  border-radius: radius("lg");
+
+  @include respond(md) {
+    grid-template-columns: 1fr;
+  }
+
+  @include respond(sm) {
+    padding: rem(25px);
+  }
+
+  &__title {
+    color: var(--heading);
+    font-size: rem(30px);
+    margin-bottom: rem(15px);
+  }
+
+  &__text {
+    color: var(--text-muted);
+  }
+
+  &__contact {
+    margin-top: rem(30px);
+  }
+
+  &__contact-item {
+    color: var(--text-muted);
+    margin-bottom: rem(12px);
+    font-weight: bold;
+  }
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: rem(10px);
+
+  &__label {
+    font-weight: bold;
+    color: var(--text);
+  }
+
+  &__input {
+    padding: rem(12px);
+    border: 1px solid var(--border-strong);
+    border-radius: radius("sm");
+    font-size: rem(15px);
+    margin-bottom: rem(8px);
+    background-color: var(--surface);
+    color: var(--text);
+    transition: border-color var(--speed), box-shadow var(--speed);
+
+    &:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(color("blue-500"), 0.25);
+    }
+  }
+
+  &__button {
+    margin-top: rem(10px);
+    padding: rem(13px);
+    border: none;
+    border-radius: radius("pill");
+    background-color: var(--accent);
+    color: contrast(color("blue-500"));
+    font-size: rem(16px);
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color var(--speed);
+
+    &:hover,
+    &:focus-visible {
+      background-color: var(--accent-hover);
+    }
+  }
+}

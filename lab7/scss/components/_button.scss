@@ -1,0 +1,33 @@
+@use "../abstracts" as *;
+
+.button {
+  border-radius: radius("pill");
+  font-weight: bold;
+  transition: background-color var(--speed), transform var(--speed) var(--ease);
+
+  &--light {
+    background-color: color("white");
+    color: contrast(color("white"));
+    padding: rem(12px) rem(25px);
+    white-space: nowrap;
+
+    &:hover,
+    &:focus-visible {
+      background-color: color("blue-100");
+      transform: translateY(rem(-2px));
+    }
+  }
+
+  &--primary {
+    display: inline-block;
+    background-color: color("blue-500");
+    color: contrast(color("blue-500"));
+    padding: rem(14px) rem(28px);
+
+    &:hover,
+    &:focus-visible {
+      background-color: color("blue-600");
+      transform: translateY(rem(-3px));
+    }
+  }
+}

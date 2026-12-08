@@ -1,0 +1,29 @@
+@use "../abstracts" as *;
+
+@each $align in (left, center, right) {
+  .u-text-#{$align} {
+    text-align: $align !important;
+  }
+}
+
+@each $key, $size in $spacers {
+  .u-mt-#{$key} {
+    margin-top: rem($size) !important;
+  }
+  .u-mb-#{$key} {
+    margin-bottom: rem($size) !important;
+  }
+}
+
+@each $name, $value in $colors {
+  .u-bg-#{$name} {
+    background-color: var(--#{$name}) !important;
+  }
+  .u-color-#{$name} {
+    color: var(--#{$name}) !important;
+  }
+}
+
+.u-sr-only {
+  @include visually-hidden;
+}

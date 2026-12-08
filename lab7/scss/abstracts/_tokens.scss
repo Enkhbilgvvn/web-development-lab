@@ -1,0 +1,76 @@
+$colors: (
+  "navy-900": #0b2545,
+  "navy-700": #13365f,
+  "blue-600": #2c64c9,
+  "blue-500": #3b7ddd,
+  "blue-300": #8fb6f2,
+  "blue-100": #e9f1fd,
+  "white": #ffffff,
+);
+
+$theme-light: (
+  "bg": #f5f8fd,
+  "surface": #ffffff,
+  "surface-soft": var(--blue-100),
+  "text": #0f1f38,
+  "text-muted": #5b6b80,
+  "heading": var(--navy-900),
+  "border": #dfe7f3,
+  "border-strong": #b7c4d8,
+  "accent": var(--blue-500),
+  "accent-hover": var(--blue-600),
+  "header-bg": var(--navy-900),
+  "hero-bg": var(--navy-700),
+  "text-on-dark": #c3d2e8,
+  "focus-ring": 3px solid var(--blue-300),
+);
+
+$theme-dark: (
+  "bg": #07172b,
+  "surface": #0f2440,
+  "surface-soft": #0d2039,
+  "text": #e4ecf7,
+  "text-muted": #9fb1c9,
+  "heading": #ffffff,
+  "border": #1f3a5c,
+  "border-strong": #35557d,
+  "accent": #5b95ea,
+  "accent-hover": #7aaaf0,
+  "header-bg": #040f1e,
+  "hero-bg": #0b2545,
+  "shadow": 0 3px 10px rgba(0, 0, 0, 0.4),
+  "shadow-hover": 0 12px 24px rgba(0, 0, 0, 0.5),
+);
+
+$radius: (
+  "sm": 5px,
+  "md": 10px,
+  "lg": 12px,
+  "pill": 999px,
+);
+
+$shadows: (
+  "shadow": 0 3px 10px rgba(0, 0, 0, 0.06),
+  "shadow-hover": 0 12px 24px rgba(11, 37, 69, 0.15),
+);
+
+$motion: (
+  "speed": 0.3s,
+  "ease": cubic-bezier(0.2, 0.8, 0.2, 1),
+);
+
+$breakpoints: (
+  "sm": 650px,
+  "md": 900px,
+  "lg": 1024px,
+);
+
+$spacers: (
+  "0": 0,
+  "1": 8px,
+  "2": 16px,
+  "3": 24px,
+  "4": 32px,
+);
+
+$root-font-size: 16px;
