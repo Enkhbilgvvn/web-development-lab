@@ -1,0 +1,27 @@
+@use "../abstracts" as *;
+
+.site-footer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: rem(30px);
+  padding: rem(40px) 7%;
+  background-color: var(--header-bg);
+  color: var(--white);
+
+  @include respond(md) {
+    grid-template-columns: 1fr;
+  }
+
+  &__title {
+    margin-bottom: rem(10px);
+  }
+
+  &__text {
+    color: var(--text-on-dark);
+  }
+
+  &__link {
+    color: var(--white);
+    text-decoration: underline;
+  }
+}

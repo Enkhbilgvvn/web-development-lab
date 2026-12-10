@@ -1,0 +1,14 @@
+{
+  "name": "bie-daalt-ineemseglel",
+  "version": "1.0.0",
+  "description": "Бие даалт: Инээмсэглэл шүдний эмнэлгийн вэб сайт",
+  "private": true,
+  "scripts": {
+    "build": "sass scss/main.scss css/style.css --style=compressed --no-source-map",
+    "watch": "sass --watch scss/main.scss css/style.css",
+    "dev": "sass scss/main.scss css/style.css --style=expanded"
+  },
+  "devDependencies": {
+    "sass": "^1.108.2"
+  }
+}

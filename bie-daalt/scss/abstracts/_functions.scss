@@ -1,0 +1,33 @@
+@use "sass:math";
+@use "sass:color";
+@use "sass:map";
+@use "tokens" as *;
+
+@function rem($px) {
+  @if $px == 0 {
+    @return 0;
+  }
+  @if math.unit($px) != "px" {
+    @error "rem() функц px утга хүлээнэ, `#{$px}` өгсөн байна.";
+  }
+  @return math.div($px, $root-font-size) * 1rem;
+}
+
+@function contrast($bg, $light: #ffffff, $dark: map.get($colors, "navy-900")) {
+  $lightness: color.channel($bg, "lightness", $space: hsl);
+  @if $lightness > 65% {
+    @return $dark;
+  }
+  @return $light;
+}
+
+@function color($name) {
+  @if not map.has-key($colors, $name) {
+    @error "`#{$name}` нэртэй өнгө $colors map-д алга.";
+  }
+  @return map.get($colors, $name);
+}
+
+@function radius($name) {
+  @return map.get($radius, $name);
+}

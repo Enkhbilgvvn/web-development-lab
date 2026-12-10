@@ -1,0 +1,51 @@
+@use "sass:map";
+@use "tokens" as *;
+
+@mixin respond($bp) {
+  @if not map.has-key($breakpoints, $bp) {
+    @error "`#{$bp}` breakpoint алга. Боломжит: #{map.keys($breakpoints)}";
+  }
+  @media (max-width: map.get($breakpoints, $bp)) {
+    @content;
+  }
+}
+
+@mixin flex-center($direction: row, $justify: center, $align: center, $gap: null) {
+  display: flex;
+  @if $direction != row {
+    flex-direction: $direction;
+  }
+  align-items: $align;
+  justify-content: $justify;
+  gap: $gap;
+}
+
+@mixin visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@mixin surface-box($radius: var(--radius)) {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: $radius;
+  box-shadow: var(--shadow);
+}
+
+@mixin responsive-grid($cols: 3, $gap: 25px) {
+  display: grid;
+  grid-template-columns: repeat($cols, 1fr);
+  gap: $gap;
+
+  @include respond(md) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include respond(sm) {
+    grid-template-columns: 1fr;
+  }
+}

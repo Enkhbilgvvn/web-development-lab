@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="mn" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Инээмсэглэл шүдний эмнэлгийн зургийн цомог, Bootstrap хувилбар.">
+    <link rel="icon" href="data:,">
+    <title>Лаб 8 | Bootstrap хувилбар</title>
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+          integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+          crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+            crossorigin="anonymous" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-brand-dark" data-bs-theme="dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Инээмсэглэл</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Цэс нээх">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Нүүр</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Зургийн цомог</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#feedback">Санал хүсэлт</a></li>
+                </ul>
+                <button type="button" class="btn btn-outline-light btn-sm ms-lg-3" id="theme-toggle" aria-pressed="false">
+                    Dark mode
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero text-center text-white py-5">
+        <div class="container py-4">
+            <h1 class="display-5 fw-bold">Шүдний эмнэлгийн зургийн цомог</h1>
+            <p class="lead mb-4">Манай эмнэлгийн орчин, тоног төхөөрөмж, баг.</p>
+            <a href="#feedback" class="btn btn-brand btn-lg rounded-pill px-4">Санал илгээх</a>
+        </div>
+    </header>
+
+    <main class="container my-5">
+
+        <section id="gallery" class="mb-5">
+            <h2 class="text-center mb-4">Зургийн цомог</h2>
+
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                <div class="col">
+                    <article class="card h-100 shadow-sm">
+                        <img src="../img/photo1.jpg" class="card-img-top" alt="Шүдний эмч, туслах эмч эмчилгээний кабинетэд" width="900" height="600" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title h5">Эмчилгээний кабинет</h3>
+                            <p class="card-text text-body-secondary">Орчин үеийн тоноглогдсон кабинет.</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <button type="button" class="btn btn-brand btn-sm like-btn" aria-pressed="false">♥ <span>0</span></button>
+                        </div>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="card h-100 shadow-sm">
+                        <img src="../img/photo2.jpg" class="card-img-top" alt="Шүдний эмч өвчтөний шүдийг үзэж байгаа нь" width="900" height="600" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title h5">Үзлэг</h3>
+                            <p class="card-text text-body-secondary">Шүд, амны хөндийн ерөнхий үзлэг.</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <button type="button" class="btn btn-brand btn-sm like-btn" aria-pressed="false">♥ <span>0</span></button>
+                        </div>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="card h-100 shadow-sm">
+                        <img src="../img/photo3.jpg" class="card-img-top" alt="Эмч нар өвчтөнд рентген зургийг тайлбарлаж байгаа нь" width="900" height="600" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title h5">Рентген оношилгоо</h3>
+                            <p class="card-text text-body-secondary">Дижитал рентгенээр оношилно.</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <button type="button" class="btn btn-brand btn-sm like-btn" aria-pressed="false">♥ <span>0</span></button>
+                        </div>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="card h-100 shadow-sm">
+                        <img src="../img/photo4.jpg" class="card-img-top" alt="Шүдний эмчилгээний төхөөрөмж, ард нь эмч" width="900" height="600" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title h5">Тоног төхөөрөмж</h3>
+                            <p class="card-text text-body-secondary">Ариутгасан, шинэ багаж хэрэгсэл.</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <button type="button" class="btn btn-brand btn-sm like-btn" aria-pressed="false">♥ <span>0</span></button>
+                        </div>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="card h-100 shadow-sm">
+                        <img src="../img/photo5.jpg" class="card-img-top" alt="Эмч нар өвчтөнтэй эмчилгээний төлөвлөгөө ярилцаж байгаа нь" width="900" height="600" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title h5">Эмчилгээний төлөвлөгөө</h3>
+                            <p class="card-text text-body-secondary">Өвчтөн бүрт тусгай төлөвлөгөө.</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <button type="button" class="btn btn-brand btn-sm like-btn" aria-pressed="false">♥ <span>0</span></button>
+                        </div>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="card h-100 shadow-sm">
+                        <img src="../img/photo6.jpg" class="card-img-top" alt="Хоёр шүдний эмч tablet барин өвчтөний хажууд" width="900" height="600" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title h5">Манай баг</h3>
+                            <p class="card-text text-body-secondary">Туршлагатай, найрсаг эмч нар.</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <button type="button" class="btn btn-brand btn-sm like-btn" aria-pressed="false">♥ <span>0</span></button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="feedback" class="row justify-content-center">
+            <div class="col-lg-7">
+                <h2 class="text-center mb-4">Санал хүсэлт</h2>
+
+                <form class="card card-body shadow-sm needs-validation" novalidate>
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Нэр</label>
+                        <input type="text" class="form-control" id="name" name="name" required minlength="2" maxlength="50">
+                        <div class="invalid-feedback">Нэрээ 2–50 тэмдэгтээр оруулна уу.</div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Имэйл</label>
+                        <input type="email" class="form-control" id="email" name="email" required placeholder="name@example.com">
+                        <div class="invalid-feedback">Зөв имэйл хаяг оруулна уу.</div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Санал</label>
+                        <textarea class="form-control" id="message" name="message" rows="4" required minlength="10" maxlength="500"></textarea>
+                        <div class="invalid-feedback">Саналаа 10–500 тэмдэгтээр бичнэ үү.</div>
+                    </div>
+                    <div class="form-check mb-3">
+                        <input class="form-check-input" type="checkbox" id="agree" required>
+                        <label class="form-check-label" for="agree">Мэдээллээ ашиглахыг зөвшөөрч байна</label>
+                        <div class="invalid-feedback">Үргэлжлүүлэхийн тулд зөвшөөрнө үү.</div>
+                    </div>
+                    <button type="submit" class="btn btn-brand rounded-pill">Илгээх</button>
+                    <div class="alert alert-success mt-3 mb-0 d-none" id="form-success" role="status">Таны санал амжилттай илгээгдлээ.</div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-brand-dark text-white-50 text-center py-4">
+        <p class="mb-0">© 2026 Инээмсэглэл шүдний эмнэлэг · Bootstrap хувилбар</p>
+    </footer>
+
+</body>
+</html>

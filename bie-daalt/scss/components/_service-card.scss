@@ -1,0 +1,51 @@
+@use "../abstracts" as *;
+
+.service-grid {
+  @include responsive-grid(3, rem(25px));
+}
+
+.service-card {
+  @include surface-box;
+  display: flex;
+  flex-direction: column;
+  padding: rem(25px);
+  transition: transform var(--speed) var(--ease),
+    box-shadow var(--speed) var(--ease),
+    border-color var(--speed);
+
+  animation: fade-up 0.6s var(--ease) both;
+  animation-delay: calc(var(--i) * 0.1s);
+
+  &:hover,
+  &:focus-within {
+    transform: translateY(rem(-6px));
+    box-shadow: var(--shadow-hover);
+    border-color: var(--accent);
+  }
+
+  &__icon {
+    font-size: rem(35px);
+    margin-bottom: rem(10px);
+    transition: transform var(--speed) var(--ease);
+  }
+
+  &:hover &__icon,
+  &:focus-within &__icon {
+    transform: scale(1.15) rotate(-8deg);
+  }
+
+  &__title {
+    color: var(--heading);
+    margin-bottom: rem(10px);
+  }
+
+  &__text {
+    color: var(--text-muted);
+    margin-bottom: rem(15px);
+  }
+
+  &__link {
+    margin-top: auto;
+    font-weight: bold;
+  }
+}

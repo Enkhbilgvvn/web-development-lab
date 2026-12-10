@@ -1,0 +1,76 @@
+@use "../abstracts" as *;
+
+.doctor-grid {
+  @include responsive-grid(3, rem(25px));
+}
+
+.flip-card {
+  perspective: rem(1000px);
+  min-height: rem(260px);
+
+  &__inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: rem(260px);
+    transform-style: preserve-3d;
+    transition: transform 0.7s var(--ease);
+  }
+
+  &.is-flipped &__inner {
+    transform: rotateY(180deg);
+  }
+
+  &__face {
+    @include flex-center(column, $gap: rem(8px));
+    @include surface-box;
+    position: absolute;
+    inset: 0;
+    padding: rem(25px);
+    text-align: center;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+
+    &--back {
+      background-color: color("navy-700");
+      color: contrast(color("navy-700"));
+      transform: rotateY(180deg);
+    }
+  }
+
+  &__icon {
+    font-size: rem(35px);
+    margin-bottom: rem(10px);
+  }
+
+  &__face--front &__title {
+    color: var(--heading);
+  }
+
+  &__face--front &__text {
+    color: var(--text-muted);
+  }
+
+  &__face--back &__text {
+    color: var(--text-on-dark);
+  }
+
+  &__btn {
+    margin-top: rem(10px);
+    padding: rem(9px) rem(20px);
+    border: none;
+    border-radius: radius("pill");
+    background-color: var(--accent);
+    color: contrast(color("blue-500"));
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color var(--speed), transform var(--speed) var(--ease);
+
+    &:hover,
+    &:focus-visible {
+      background-color: var(--accent-hover);
+      transform: scale(1.05);
+    }
+  }
+}

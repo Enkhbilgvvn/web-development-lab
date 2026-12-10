@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+@theme {
+  --color-brand: #2c64c9;
+  --color-brand-hover: #1f4fa3;
+  --color-navy: #0b2545;
+  --color-navy-light: #13365f;
+}
+
+@layer base {
+  [data-theme="dark"] {
+    --color-brand: #2c64c9;
+    --color-brand-hover: #3b7ddd;
+    --color-navy: #040f1e;
+    --color-navy-light: #0b2545;
+  }
+}

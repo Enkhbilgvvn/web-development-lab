@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="mn" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Инээмсэглэл шүдний эмнэлгийн зургийн цомог, Tailwind хувилбар.">
+    <link rel="icon" href="data:,">
+    <title>Лаб 8 | Tailwind хувилбар</title>
+    <link rel="stylesheet" href="dist/output.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-900 dark:text-slate-100">
+
+    <nav class="bg-navy text-white">
+        <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-4 px-4 py-3">
+            <a href="#" class="mr-auto text-xl font-bold">Инээмсэглэл</a>
+            <button type="button" id="menu-btn" class="rounded border border-white/30 px-3 py-1 lg:hidden" aria-controls="main-menu" aria-expanded="false" aria-label="Цэс нээх">☰</button>
+            <ul id="main-menu" class="hidden w-full flex-col gap-2 lg:flex lg:w-auto lg:flex-row lg:gap-6">
+                <li><a href="#" class="font-medium text-white">Нүүр</a></li>
+                <li><a href="#gallery" class="text-white/75 hover:text-white">Зургийн цомог</a></li>
+                <li><a href="#feedback" class="text-white/75 hover:text-white">Санал хүсэлт</a></li>
+                <li><button type="button" id="theme-toggle" aria-pressed="false" class="rounded-md border border-white/40 px-3 py-1 text-sm hover:bg-white/10">Dark mode</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="bg-navy-light px-4 py-16 text-center text-white">
+        <h1 class="text-4xl font-bold md:text-5xl">Шүдний эмнэлгийн зургийн цомог</h1>
+        <p class="mt-4 text-lg text-white/80">Манай эмнэлгийн орчин, тоног төхөөрөмж, баг.</p>
+        <a href="#feedback" class="mt-8 inline-block rounded-full bg-brand px-6 py-3 text-lg font-medium text-white hover:bg-brand-hover">Санал илгээх</a>
+    </header>
+
+    <main class="mx-auto my-12 max-w-6xl px-4">
+
+        <section id="gallery" class="mb-16">
+            <h2 class="mb-8 text-center text-3xl font-bold">Зургийн цомог</h2>
+            <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+                <article class="flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm dark:border-slate-700 dark:bg-slate-800">
+                    <img src="../img/photo1.jpg" alt="Шүдний эмч, туслах эмч эмчилгээний кабинетэд" width="900" height="600" loading="lazy" class="aspect-[3/2] w-full object-cover">
+                    <div class="flex flex-1 flex-col gap-2 p-5">
+                        <h3 class="text-lg font-semibold">Эмчилгээний кабинет</h3>
+                        <p class="text-slate-500 dark:text-slate-400">Орчин үеийн тоноглогдсон кабинет.</p>
+                        <button type="button" class="like-btn mt-auto self-start rounded-md bg-brand px-3 py-1 text-sm text-white hover:bg-brand-hover" aria-pressed="false">♥ <span>0</span></button>
+                    </div>
+                </article>
+                <article class="flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm dark:border-slate-700 dark:bg-slate-800">
+                    <img src="../img/photo2.jpg" alt="Шүдний эмч өвчтөний шүдийг үзэж байгаа нь" width="900" height="600" loading="lazy" class="aspect-[3/2] w-full object-cover">
+                    <div class="flex flex-1 flex-col gap-2 p-5">
+                        <h3 class="text-lg font-semibold">Үзлэг</h3>
+                        <p class="text-slate-500 dark:text-slate-400">Шүд, амны хөндийн ерөнхий үзлэг.</p>
+                        <button type="button" class="like-btn mt-auto self-start rounded-md bg-brand px-3 py-1 text-sm text-white hover:bg-brand-hover" aria-pressed="false">♥ <span>0</span></button>
+                    </div>
+                </article>
+                <article class="flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm dark:border-slate-700 dark:bg-slate-800">
+                    <img src="../img/photo3.jpg" alt="Эмч нар өвчтөнд рентген зургийг тайлбарлаж байгаа нь" width="900" height="600" loading="lazy" class="aspect-[3/2] w-full object-cover">
+                    <div class="flex flex-1 flex-col gap-2 p-5">
+                        <h3 class="text-lg font-semibold">Рентген оношилгоо</h3>
+                        <p class="text-slate-500 dark:text-slate-400">Дижитал рентгенээр оношилно.</p>
+                        <button type="button" class="like-btn mt-auto self-start rounded-md bg-brand px-3 py-1 text-sm text-white hover:bg-brand-hover" aria-pressed="false">♥ <span>0</span></button>
+                    </div>
+                </article>
+                <article class="flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm dark:border-slate-700 dark:bg-slate-800">
+                    <img src="../img/photo4.jpg" alt="Шүдний эмчилгээний төхөөрөмж, ард нь эмч" width="900" height="600" loading="lazy" class="aspect-[3/2] w-full object-cover">
+                    <div class="flex flex-1 flex-col gap-2 p-5">
+                        <h3 class="text-lg font-semibold">Тоног төхөөрөмж</h3>
+                        <p class="text-slate-500 dark:text-slate-400">Ариутгасан, шинэ багаж хэрэгсэл.</p>
+                        <button type="button" class="like-btn mt-auto self-start rounded-md bg-brand px-3 py-1 text-sm text-white hover:bg-brand-hover" aria-pressed="false">♥ <span>0</span></button>
+                    </div>
+                </article>
+                <article class="flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm dark:border-slate-700 dark:bg-slate-800">
+                    <img src="../img/photo5.jpg" alt="Эмч нар өвчтөнтэй эмчилгээний төлөвлөгөө ярилцаж байгаа нь" width="900" height="600" loading="lazy" class="aspect-[3/2] w-full object-cover">
+                    <div class="flex flex-1 flex-col gap-2 p-5">
+                        <h3 class="text-lg font-semibold">Эмчилгээний төлөвлөгөө</h3>
+                        <p class="text-slate-500 dark:text-slate-400">Өвчтөн бүрт тусгай төлөвлөгөө.</p>
+                        <button type="button" class="like-btn mt-auto self-start rounded-md bg-brand px-3 py-1 text-sm text-white hover:bg-brand-hover" aria-pressed="false">♥ <span>0</span></button>
+                    </div>
+                </article>
+                <article class="flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm dark:border-slate-700 dark:bg-slate-800">
+                    <img src="../img/photo6.jpg" alt="Хоёр шүдний эмч tablet барин өвчтөний хажууд" width="900" height="600" loading="lazy" class="aspect-[3/2] w-full object-cover">
+                    <div class="flex flex-1 flex-col gap-2 p-5">
+                        <h3 class="text-lg font-semibold">Манай баг</h3>
+                        <p class="text-slate-500 dark:text-slate-400">Туршлагатай, найрсаг эмч нар.</p>
+                        <button type="button" class="like-btn mt-auto self-start rounded-md bg-brand px-3 py-1 text-sm text-white hover:bg-brand-hover" aria-pressed="false">♥ <span>0</span></button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="feedback" class="mx-auto max-w-2xl">
+            <h2 class="mb-8 text-center text-3xl font-bold">Санал хүсэлт</h2>
+            <form id="feedback-form" novalidate class="group flex flex-col gap-4 rounded-xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-700 dark:bg-slate-800">
+                <div class="flex flex-col gap-1">
+                    <label for="name" class="font-medium">Нэр</label>
+                    <input type="text" id="name" name="name" required minlength="2" maxlength="50" class="peer rounded-md border border-slate-300 bg-white px-3 py-2 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/30 group-data-[submitted]:invalid:border-red-500 dark:border-slate-600 dark:bg-slate-900">
+                    <p class="hidden text-sm text-red-600 group-data-[submitted]:peer-invalid:block dark:text-red-400">Нэрээ 2–50 тэмдэгтээр оруулна уу.</p>
+                </div>
+                <div class="flex flex-col gap-1">
+                    <label for="email" class="font-medium">Имэйл</label>
+                    <input type="email" id="email" name="email" required placeholder="name@example.com" class="peer rounded-md border border-slate-300 bg-white px-3 py-2 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/30 group-data-[submitted]:invalid:border-red-500 dark:border-slate-600 dark:bg-slate-900">
+                    <p class="hidden text-sm text-red-600 group-data-[submitted]:peer-invalid:block dark:text-red-400">Зөв имэйл хаяг оруулна уу.</p>
+                </div>
+                <div class="flex flex-col gap-1">
+                    <label for="message" class="font-medium">Санал</label>
+                    <textarea id="message" name="message" rows="4" required minlength="10" maxlength="500" class="peer rounded-md border border-slate-300 bg-white px-3 py-2 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/30 group-data-[submitted]:invalid:border-red-500 dark:border-slate-600 dark:bg-slate-900"></textarea>
+                    <p class="hidden text-sm text-red-600 group-data-[submitted]:peer-invalid:block dark:text-red-400">Саналаа 10–500 тэмдэгтээр бичнэ үү.</p>
+                </div>
+                <div class="flex flex-col gap-1">
+                    <label class="flex items-center gap-2">
+                        <input type="checkbox" id="agree" required class="peer size-4 accent-brand">
+                        <span>Мэдээллээ ашиглахыг зөвшөөрч байна</span>
+                    </label>
+                    <p class="hidden text-sm text-red-600 dark:text-red-400" id="agree-error">Үргэлжлүүлэхийн тулд зөвшөөрнө үү.</p>
+                </div>
+                <button type="submit" class="rounded-full bg-brand px-4 py-2 font-medium text-white hover:bg-brand-hover">Илгээх</button>
+                <p id="form-success" role="status" class="hidden rounded-md bg-green-100 px-4 py-3 text-green-800 dark:bg-green-900/40 dark:text-green-300">Таны санал амжилттай илгээгдлээ.</p>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="bg-navy py-6 text-center text-white/60">
+        <p>© 2026 Инээмсэглэл шүдний эмнэлэг · Tailwind хувилбар</p>
+    </footer>
+
+</body>
+</html>

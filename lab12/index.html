@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Сугалааны дугаарыг жишиг серверээр асинхроноор шалгах хуудас.">
+    <link rel="icon" href="data:,">
+    <title>Лаб 12 | Асинхрон JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="js/async.js" defer></script>
+    <script src="js/mockApi.js" defer></script>
+    <script src="js/check.js" defer></script>
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <a href="#" class="logo">Сугалаа шалгагч</a>
+        <span class="tag">Лаб 12 · Асинхрон JavaScript</span>
+    </header>
+
+    <main class="container">
+        <section class="panel">
+            <h1>Сугалааны дугаар шалгах</h1>
+            <p class="intro">Дугаар бүрийг мөр, таслал эсвэл цэг таслалаар тусгаарлаж оруулна. Дугаар нь 6 оронтой тоо байна. Жишиг сервер 0.2–1.2 секундэд хариулж, заримдаа алдаа гаргана.</p>
+
+            <form id="check-form" aria-busy="false">
+                <div class="field">
+                    <label for="numbers">Дугаарууд</label>
+                    <textarea id="numbers" rows="6" placeholder="123456&#10;700000"></textarea>
+                    <button type="button" id="sample-btn" class="link-btn">Жишээ дугаар оруулах</button>
+                </div>
+
+                <div class="row">
+                    <div class="field">
+                        <label for="limit">Нэгэн зэрэг илгээх хүсэлт</label>
+                        <select id="limit">
+                            <option value="1">1 (дараалан)</option>
+                            <option value="3" selected>3</option>
+                            <option value="all">Бүгдийг зэрэг</option>
+                        </select>
+                    </div>
+                    <div class="actions">
+                        <button type="submit" id="submit-btn">Шалгах</button>
+                        <button type="button" id="cancel-btn" class="secondary" hidden>Цуцлах</button>
+                    </div>
+                </div>
+            </form>
+
+            <p id="summary" class="summary" role="status"></p>
+            <ol id="results" class="results" aria-live="polite"></ol>
+        </section>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Инээмсэглэл шүдний эмнэлгийн санал хүсэлтийн form, JavaScript validation.">
+    <link rel="icon" href="data:,">
+    <title>Лаб 9 | JavaScript validation</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="js/validators.js" defer></script>
+    <script src="js/algorithms.js" defer></script>
+    <script src="js/experiments.js" defer></script>
+    <script src="js/form.js" defer></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <a href="#" class="logo">Инээмсэглэл</a>
+        <nav aria-label="Үндсэн цэс">
+            <a href="#feedback">Санал хүсэлт</a>
+            <a href="#experiments-section">Туршилт</a>
+            <a href="tests.html">Тест</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section id="feedback" class="card">
+            <h1>Санал хүсэлт</h1>
+            <p class="intro">Манай эмнэлгийн үйлчилгээний талаарх саналаа үлдээнэ үү.</p>
+
+            <form id="feedback-form" novalidate>
+                <div class="field">
+                    <label for="name">Нэр</label>
+                    <input type="text" id="name" name="name" autocomplete="name" aria-describedby="name-error">
+                    <p class="error" id="name-error" aria-live="polite"></p>
+                </div>
+
+                <div class="field">
+                    <label for="email">Имэйл</label>
+                    <input type="email" id="email" name="email" autocomplete="email" placeholder="name@example.com" aria-describedby="email-error">
+                    <p class="error" id="email-error" aria-live="polite"></p>
+                </div>
+
+                <div class="field">
+                    <label for="password">Нууц үг</label>
+                    <input type="password" id="password" name="password" autocomplete="new-password" aria-describedby="password-hint password-error">
+                    <p class="hint" id="password-hint">Дор хаяж 8 тэмдэгт, үсэг болон тоо агуулсан, хоосон зайгүй.</p>
+                    <p class="error" id="password-error" aria-live="polite"></p>
+                </div>
+
+                <div class="field">
+                    <label for="message">Санал</label>
+                    <textarea id="message" name="message" rows="5" aria-describedby="message-error"></textarea>
+                    <p class="error" id="message-error" aria-live="polite"></p>
+                </div>
+
+                <button type="submit">Илгээх</button>
+                <p id="form-status" class="form-status" role="status"></p>
+            </form>
+        </section>
+
+        <section id="experiments-section" class="card">
+            <h2>Хувьсагч, төрөл, хөрвүүлэлтийн туршилт</h2>
+            <p class="intro">Үр дүн нь DevTools-ийн Console дээр <code>console.table</code>-аар бас гарна (F12).</p>
+            <div id="experiments"></div>
+        </section>
+
+    </main>
+
+</body>
+</html>

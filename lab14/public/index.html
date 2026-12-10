@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Инээмсэглэл шүдний эмнэлгийн зургийн цомог, серверээс fetch-ээр уншдаг хувилбар.">
+    <link rel="icon" href="data:,">
+    <title>Лаб 14 | Зургийн цомог</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a href="/" class="logo">Инээмсэглэл</a>
+        <nav aria-label="Үндсэн цэс"><a href="/" aria-current="page">Цомог</a><a href="/submit.php">Санал хүсэлт</a></nav>
+    </header>
+
+    <main class="container">
+        <h1>Зургийн цомог</h1>
+        <p class="server-note">Сервер: <span id="server-name">…</span></p>
+
+        <form id="filters" class="controls" role="search">
+            <label>Хайх <input type="search" name="q" placeholder="Гарчиг, салбар"></label>
+            <label>Шошго <select name="tag"><option value="">Бүгд</option></select></label>
+            <label>Эрэмбэ
+                <select name="sort">
+                    <option value="title">Цагаан толгойгоор</option>
+                    <option value="likes">Их таалагдсан</option>
+                </select>
+            </label>
+        </form>
+
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+        <div id="grid" class="grid"></div>
+        <nav id="pager" class="pager" aria-label="Хуудаслалт"></nav>
+
+        <section class="panel">
+            <h2>Зураг нэмэх</h2>
+            <form id="create-form" novalidate>
+                <div class="field"><label for="title">Гарчиг</label><input id="title" name="title"><p class="error" id="title-error"></p></div>
+                <div class="field"><label for="place">Салбар</label><input id="place" name="place"><p class="error" id="place-error"></p></div>
+                <div class="field"><label for="tags">Шошго (таслалаар)</label><input id="tags" name="tags" placeholder="эмчилгээ, баг"></div>
+                <button type="submit">Нэмэх</button>
+                <p id="create-status" class="status" role="status"></p>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

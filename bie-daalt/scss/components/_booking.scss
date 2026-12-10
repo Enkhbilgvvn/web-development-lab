@@ -1,0 +1,104 @@
+@use "../abstracts" as *;
+
+.form {
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: rem(6px);
+  }
+
+  &__input[aria-invalid="true"] {
+    border-color: var(--danger);
+  }
+
+  &__hint {
+    color: var(--text-muted);
+    font-size: rem(13px);
+  }
+
+  &__error {
+    color: var(--danger);
+    font-size: rem(13px);
+    font-weight: bold;
+
+    &:empty {
+      display: none;
+    }
+  }
+
+  &__button:disabled {
+    opacity: 0.6;
+    cursor: progress;
+  }
+
+  &__status {
+    &:empty {
+      display: none;
+    }
+
+    padding: rem(12px) rem(16px);
+    border-radius: radius("sm");
+    font-weight: bold;
+
+    &--success {
+      background-color: var(--success-bg);
+      color: var(--success);
+    }
+
+    &--error {
+      background-color: var(--danger-bg);
+      color: var(--danger);
+    }
+
+    &--info {
+      background-color: var(--surface);
+      color: var(--text-muted);
+    }
+  }
+}
+
+.booking-result {
+  max-width: rem(560px);
+  margin: rem(60px) auto;
+
+  &__list {
+    @include surface-box;
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: rem(10px) rem(20px);
+    margin-bottom: rem(30px);
+    padding: rem(25px);
+
+    dt {
+      color: var(--text-muted);
+    }
+
+    dd {
+      font-weight: bold;
+    }
+  }
+
+  &__errors {
+    margin-bottom: rem(30px);
+    padding: rem(20px) rem(20px) rem(20px) rem(40px);
+    border-radius: radius("sm");
+    background-color: var(--danger-bg);
+    color: var(--danger);
+  }
+}
+
+.skip-link {
+  position: absolute;
+  top: rem(-60px);
+  left: rem(10px);
+  z-index: 100;
+  padding: rem(10px) rem(16px);
+  border-radius: radius("sm");
+  background-color: var(--white);
+  color: var(--navy-900);
+  font-weight: bold;
+
+  &:focus {
+    top: rem(10px);
+  }
+}

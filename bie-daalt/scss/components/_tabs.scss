@@ -1,0 +1,80 @@
+@use "../abstracts" as *;
+
+.services {
+  &__toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: rem(15px);
+    margin-bottom: rem(10px);
+  }
+
+  &__search {
+    flex: 0 1 rem(260px);
+    margin-bottom: 0;
+
+    @include respond(sm) {
+      flex-basis: 100%;
+    }
+  }
+
+  &__echo {
+    min-height: 1.5em;
+    margin-bottom: rem(15px);
+    color: var(--text-muted);
+  }
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: rem(8px);
+
+  &__tab {
+    padding: rem(9px) rem(18px);
+    border: 1px solid var(--border-strong);
+    border-radius: radius("pill");
+    background-color: var(--surface);
+    color: var(--text);
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color var(--speed), color var(--speed), border-color var(--speed);
+
+    &:hover {
+      border-color: var(--accent);
+    }
+
+    &[aria-selected="true"] {
+      background-color: var(--blue-600);
+      border-color: var(--blue-600);
+      color: var(--white);
+    }
+  }
+}
+
+.service-grid__empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.service-card {
+  &__badge {
+    align-self: flex-start;
+    margin-bottom: rem(10px);
+    padding: rem(3px) rem(10px);
+    border-radius: radius("pill");
+    background-color: var(--surface-soft);
+    color: var(--accent);
+    font-size: rem(12px);
+    font-weight: bold;
+  }
+
+  &__meta {
+    margin-bottom: rem(15px);
+    color: var(--heading);
+    font-weight: bold;
+  }
+}

@@ -1,0 +1,105 @@
+@use "../abstracts" as *;
+
+.nav {
+  @include flex-center($justify: normal, $gap: rem(30px));
+  padding: rem(15px) 7%;
+  background-color: var(--header-bg);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+
+  @include respond(lg) {
+    gap: rem(18px);
+  }
+
+  @include respond(sm) {
+    flex-wrap: wrap;
+    gap: rem(12px);
+  }
+
+  &__logo {
+    font-size: rem(22px);
+    font-weight: bold;
+    color: var(--white);
+    margin-right: auto;
+  }
+
+  &__list {
+    @include flex-center($justify: normal, $gap: rem(26px));
+    list-style: none;
+
+    @include respond(lg) {
+      gap: rem(16px);
+    }
+
+    @include respond(sm) {
+      display: none;
+      order: 3;
+      flex-direction: column;
+      align-items: flex-start;
+      width: 100%;
+      gap: rem(12px);
+      padding-top: rem(10px);
+    }
+  }
+
+  &__link {
+    position: relative;
+    color: var(--text-on-dark);
+    font-weight: bold;
+    transition: color var(--speed);
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: rem(-4px);
+      width: 100%;
+      height: 2px;
+      background-color: var(--blue-300);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform var(--speed) var(--ease);
+    }
+
+    &:hover,
+    &:focus-visible {
+      color: var(--white);
+
+      &::after {
+        transform: scaleX(1);
+      }
+    }
+  }
+
+  &__toggle {
+    position: absolute;
+    opacity: 0;
+
+    &:focus-visible + .nav__hamburger {
+      outline: var(--focus-ring);
+    }
+
+    @include respond(sm) {
+      &:checked ~ .nav__list {
+        display: flex;
+      }
+    }
+  }
+
+  &__hamburger {
+    display: none;
+    flex-direction: column;
+    gap: rem(5px);
+    padding: rem(8px);
+    cursor: pointer;
+
+    span {
+      width: rem(25px);
+      height: 3px;
+      background-color: var(--white);
+    }
+
+    @include respond(sm) {
+      display: flex;
+    }
+  }
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Инээмсэглэл шүдний эмнэлгийн зургийн цомог: tab, lightbox, like, аюулгүй хайлт.">
+    <link rel="icon" href="data:,">
+    <title>Лаб 11 | DOM ба Event</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="js/pure.js" defer></script>
+    <script src="js/data.js" defer></script>
+    <script src="js/echo.js" defer></script>
+    <script src="js/tabs.js" defer></script>
+    <script src="js/lightbox.js" defer></script>
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+    <a class="skip-link" href="#main">Үндсэн агуулга руу шилжих</a>
+
+    <header class="site-header">
+        <a href="#" class="logo">Инээмсэглэл</a>
+        <nav aria-label="Үндсэн цэс">
+            <a href="#main">Цомог</a>
+            <a href="tests.html">Тест</a>
+        </nav>
+    </header>
+
+    <main id="main" class="container">
+        <h1>Зургийн цомог</h1>
+
+        <div class="toolbar">
+            <div class="field">
+                <label for="search">Гарчгаар хайх</label>
+                <input type="search" id="search" autocomplete="off" placeholder="жишээ нь: үзлэг">
+            </div>
+            <p id="liked-count" class="liked-count" aria-live="polite"></p>
+        </div>
+        <p id="echo" class="echo" aria-live="polite"></p>
+
+        <div id="tablist" class="tabs" role="tablist" aria-label="Ангилал">
+            <button type="button" role="tab" id="tab-all" data-tab="all" aria-controls="panel">Бүгд</button>
+            <button type="button" role="tab" id="tab-cabinet" data-tab="cabinet" aria-controls="panel">Кабинет</button>
+            <button type="button" role="tab" id="tab-treatment" data-tab="treatment" aria-controls="panel">Эмчилгээ</button>
+            <button type="button" role="tab" id="tab-team" data-tab="team" aria-controls="panel">Баг</button>
+        </div>
+
+        <div id="panel" role="tabpanel" aria-label="Зургууд" tabindex="0">
+            <div id="grid" class="grid" aria-busy="true"></div>
+        </div>
+    </main>
+
+    <dialog id="lightbox" class="lightbox" aria-label="Зураг томруулж харах">
+        <figure>
+            <img src="" alt="">
+            <figcaption aria-live="polite"></figcaption>
+        </figure>
+        <div class="lightbox__controls">
+            <button type="button" data-step="-1" aria-label="Өмнөх зураг">← Өмнөх</button>
+            <button type="button" class="lightbox__close" aria-label="Хаах (Esc)">✕ Хаах</button>
+            <button type="button" data-step="1" aria-label="Дараагийн зураг">Дараах →</button>
+        </div>
+    </dialog>
+
+</body>
+</html>

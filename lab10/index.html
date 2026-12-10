@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Инээмсэглэл шүдний эмнэлгийн зургийн цомог: функц, массив, объект, class.">
+    <link rel="icon" href="data:,">
+    <title>Лаб 10 | Зургийн цомог</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="js/validators.js" defer></script>
+    <script src="js/utils.js" defer></script>
+    <script src="js/photoTools.js" defer></script>
+    <script src="js/objectTools.js" defer></script>
+    <script src="js/album.js" defer></script>
+    <script src="js/bugs.js" defer></script>
+    <script src="js/data.js" defer></script>
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <a href="#" class="logo">Инээмсэглэл</a>
+        <nav aria-label="Үндсэн цэс">
+            <a href="#gallery">Цомог</a>
+            <a href="#add">Зураг нэмэх</a>
+            <a href="tests.html">Тест</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section aria-labelledby="featured-title">
+            <h2 id="featured-title">Онцлох зургууд</h2>
+            <div id="featured" class="grid grid--featured"></div>
+        </section>
+
+        <section id="gallery" aria-labelledby="gallery-title">
+            <h1 id="gallery-title">Зургийн цомог</h1>
+
+            <div class="controls">
+                <label>Хайх
+                    <input type="search" id="search" placeholder="Гарчгаар хайх">
+                </label>
+                <label>Шошго
+                    <select id="tag"></select>
+                </label>
+                <label>Салбар
+                    <select id="place"></select>
+                </label>
+                <label>Эрэмбэ
+                    <select id="sort">
+                        <option value="">Анхны дараалал</option>
+                        <option value="likes">Их таалагдсан</option>
+                        <option value="date">Шинэ нь эхэндээ</option>
+                        <option value="title">Гарчгаар (А–Я)</option>
+                    </select>
+                </label>
+            </div>
+            <p id="count" class="count" aria-live="polite"></p>
+
+            <div id="grid" class="grid"></div>
+        </section>
+
+        <section id="add" class="panel" aria-labelledby="add-title">
+            <h2 id="add-title">Зураг нэмэх</h2>
+            <form id="add-form" novalidate>
+                <div class="field">
+                    <label for="title">Гарчиг</label>
+                    <input id="title" name="title" type="text" aria-describedby="title-error">
+                    <p class="error" id="title-error" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                    <label for="place-input">Салбар</label>
+                    <input id="place-input" name="place" type="text" aria-describedby="place-error">
+                    <p class="error" id="place-error" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                    <label for="date">Огноо</label>
+                    <input id="date" name="date" type="date" aria-describedby="date-error">
+                    <p class="error" id="date-error" aria-live="polite"></p>
+                </div>
+                <button type="submit">Нэмэх</button>
+                <p id="add-status" class="status" role="status"></p>
+            </form>
+            <button type="button" id="reset-btn" class="link-btn">Анхны өгөгдөл рүү буцаах</button>
+        </section>
+
+    </main>
+
+</body>
+</html>

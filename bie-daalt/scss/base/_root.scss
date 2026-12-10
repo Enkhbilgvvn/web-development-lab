@@ -1,0 +1,31 @@
+@use "sass:map";
+@use "../abstracts" as *;
+
+:root {
+  @each $name, $value in $colors {
+    --#{$name}: #{$value};
+  }
+
+  @each $name, $value in $theme-light {
+    --#{$name}: #{$value};
+  }
+
+  @each $name, $value in $radius {
+    --radius-#{$name}: #{$value};
+  }
+  --radius: #{radius("md")};
+
+  @each $name, $value in $shadows {
+    --#{$name}: #{$value};
+  }
+
+  @each $name, $value in $motion {
+    --#{$name}: #{$value};
+  }
+}
+
+[data-theme="dark"] {
+  @each $name, $value in $theme-dark {
+    --#{$name}: #{$value};
+  }
+}

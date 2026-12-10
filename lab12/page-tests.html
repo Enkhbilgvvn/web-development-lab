@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:,">
+    <title>Лаб 12 | Хуудасны тест</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="js/async.js" defer></script>
+    <script src="js/mockApi.js" defer></script>
+    <script src="js/check.js" defer></script>
+    <script src="js/app.js" defer></script>
+    <script src="tests/page-tests.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <section class="panel">
+            <h1>Даалгавар 4-ийн тест</h1>
+            <p id="test-summary" class="summary"></p>
+            <ul id="test-results" class="results"></ul>
+        </section>
+        <section class="panel" style="margin-top:20px">
+            <form id="check-form" aria-busy="false">
+                <textarea id="numbers" aria-label="Дугаарууд"></textarea>
+                <select id="limit" aria-label="Хязгаар"><option value="1">1</option><option value="3" selected>3</option><option value="all">all</option></select>
+                <button type="submit" id="submit-btn">Шалгах</button>
+                <button type="button" id="cancel-btn" class="secondary" hidden>Цуцлах</button>
+                <button type="button" id="sample-btn" class="link-btn">Жишээ</button>
+            </form>
+            <p id="summary" class="summary" role="status"></p>
+            <ol id="results" class="results"></ol>
+        </section>
+    </main>
+</body>
+</html>

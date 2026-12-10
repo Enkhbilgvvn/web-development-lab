@@ -1,0 +1,40 @@
+:root {
+    --brand: #2c64c9;
+    --brand-hover: #1f4fa3;
+    --brand-dark: #0b2545;
+    --brand-hero: #13365f;
+}
+
+[data-bs-theme="dark"] {
+    --brand: #2c64c9;
+    --brand-hover: #3b7ddd;
+    --brand-dark: #040f1e;
+    --brand-hero: #0b2545;
+}
+
+.btn-brand {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: var(--brand);
+    --bs-btn-border-color: var(--brand);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--brand-hover);
+    --bs-btn-hover-border-color: var(--brand-hover);
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: var(--brand-hover);
+    --bs-btn-active-border-color: var(--brand-hover);
+    --bs-btn-focus-shadow-rgb: 44, 100, 201;
+}
+
+.bg-brand-dark {
+    background-color: var(--brand-dark);
+}
+
+.hero {
+    background-color: var(--brand-hero);
+}
+
+.card-img-top {
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}

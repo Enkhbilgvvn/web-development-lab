@@ -1,0 +1,18 @@
+@use "../abstracts" as *;
+
+.section {
+  max-width: rem(1200px);
+  margin: rem(70px) auto;
+  padding: 0 rem(20px);
+
+  &__title {
+    color: var(--heading);
+    font-size: rem(30px);
+    margin-bottom: rem(30px);
+  }
+
+  &__intro {
+    color: var(--text-muted);
+    margin: rem(-18px) 0 rem(30px);
+  }
+}
